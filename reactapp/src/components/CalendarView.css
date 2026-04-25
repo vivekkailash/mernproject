@@ -1,0 +1,100 @@
+/* Wrapper for react calendar component */
+.calendar-container {
+  max-width: 360px;
+  width: 100%;
+  margin: 0 auto 3rem;
+  background-color: #d4f7d4;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* React calendar base */
+.react-calendar {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #a0a096;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.125em;
+}
+
+/* Navigation styles */
+.react-calendar__navigation {
+  height: 44px;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.react-calendar__navigation button {
+  min-width: 44px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1.3rem;
+  padding: 5px 10px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.react-calendar__navigation button:hover {
+  background-color: #e4e9f0;
+}
+
+/* Weekday labels */
+.react-calendar__month-view__weekdays {
+  font-weight: 700;
+  text-align: center;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  color: #555;
+}
+
+/* Day tiles */
+.react-calendar__tile {
+  padding: 12px 0;
+  text-align: center;
+  border-radius: 50%;
+  transition: background-color 0.25s ease;
+}
+
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background-color: #e4e9f0;
+  cursor: pointer;
+}
+
+.react-calendar__tile--now {
+  font-weight: bold;
+  background-color: #fff855;
+  border-radius: 50%;
+}
+
+.react-calendar__tile--active {
+  background-color: #2574f5;
+  color: white;
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+/* Custom event-day highlight */
+.event-day {
+  background-color: #76baff !important;
+  color: white !important;
+  border-radius: 50% !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .calendar-container {
+    max-width: 100%;
+    padding: 8px;
+  }
+
+  .react-calendar__tile {
+    padding: 8px 0;
+  }
+}

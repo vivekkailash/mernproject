@@ -1,0 +1,74 @@
+/* Global reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Reset margins and paddings */
+body,
+h1, h2,
+p, ul, li,
+input, textarea, button {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e1e1e;
+}
+
+/* Base body styles */
+body {
+  background-color: #f6f9fe;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+/* Headings */
+h1 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #2574f5;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-weight: 600;
+  font-size: 1.75rem;
+  color: #333;
+  text-align: center;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Disable outline but keep focus cursor accessible */
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 2px solid #2574f5;
+  outline-offset: 2px;
+}
+
+/* Scrollbar styling (optional) */
+body::-webkit-scrollbar {
+  width: 10px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #f6f9fe;
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: #2574f5;
+  border-radius: 10px;
+  border: 2px solid #f6f9fe;
+}
+
+/* Form container for uniform width */
+.container {
+  width: 100%;
+  max-width: 480px;
+}
